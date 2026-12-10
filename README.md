@@ -23,4 +23,3 @@
 </td>
 </tr>
 </table>
-<img width="500" height="250" alt="Untitled848_20261210205845" src="https://github.com/user-attachments/assets/84cda8f6-1748-4228-97cd-6bf64d576b00" />
