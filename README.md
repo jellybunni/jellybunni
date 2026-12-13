@@ -19,7 +19,8 @@
 <br><br>
 
 𝓐<a href="https://jellybunni.atabook.org">ta</a> 𝓟<a href="https://en.pronouns.page/@famxlyippee">rns</a>    <br><br><a href="https://guns.lol/jimmyiktt">𝓖un</a>𝓵𝓸𝓵
-
+<br><br>
+  ,   ᜊᩚ(  ҂ ‸ ＾)ᩚ     ,
 </td>
 </tr>
 </table>
